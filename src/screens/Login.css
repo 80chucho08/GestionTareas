@@ -1,0 +1,66 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.login-container {
+    display: flex;
+    height: 100vh; /* 100% del alto de la pantalla */
+}
+
+
+
+.left {
+     flex: 2; /* más grande */
+    background-color: #2F2F2F;
+}
+
+.right {
+     flex: 1; /* más grande */
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column
+}
+h2 {
+    font-family: 'Roboto', sans-serif;
+    letter-spacing: 2px;
+    font-weight: bold;
+    font-size: 30px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* separación entre inputs y botón */
+}
+
+
+.form-container {
+    width: 300px;
+    padding: 20px;
+    background-color: #F1D8CE;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* separación entre inputs y botón */
+}
+
+.input {
+    padding: 10px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #CE3A00;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+}
